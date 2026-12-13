@@ -1,0 +1,4 @@
+ncclient>=0.6.15
+lxml>=4.9
+python-dotenv>=1.0
+# WebEx dependency goes here (added by the WebEx integration owner)
