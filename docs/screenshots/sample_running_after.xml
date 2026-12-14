@@ -1,0 +1,29 @@
+<data xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+  <interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces">
+    <interface>
+      <name>GigabitEthernet2</name>
+      <description>Customer A uplink</description>
+      <type xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">ianaift:ethernetCsmacd</type>
+      <enabled>true</enabled>
+    </interface>
+    <interface>
+      <name>Loopback100</name>
+      <description>Configured by L1 via NETCONF automation</description>
+      <type xmlns:ianaift="urn:ietf:params:xml:ns:yang:iana-if-type">ianaift:softwareLoopback</type>
+      <enabled>true</enabled>
+      <ipv4 xmlns="urn:ietf:params:xml:ns:yang:ietf-ip">
+        <address>
+          <ip>10.100.100.1</ip>
+          <netmask>255.255.255.255</netmask>
+        </address>
+      </ipv4>
+    </interface>
+  </interfaces>
+  <native xmlns="http://cisco.com/ns/yang/Cisco-IOS-XE-native">
+    <banner>
+      <motd>
+        <banner>Authorized access only</banner>
+      </motd>
+    </banner>
+  </native>
+</data>
