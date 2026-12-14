@@ -33,8 +33,6 @@ The tool automates three common Layer 1 (L1) Support Engineer router tasks on Ci
 | **Jana** | WebEx integration & DevOps | `notifications/`, WebEx dependencies in `requirements.txt`, README polish, E2E testing | WebEx REST API / Markdown messaging, Python packaging & environment setup, end-to-end integration testing |
 | **Daemiel** | Documentation & presentation lead | `docs/` (`rubric_answers.md`, `team_reflection.md`, `presentation.pptx`, `screenshots/`) | Technical documentation, Git/GitHub collaboration, summarizing architecture and test evidence for presentation |
 
-> **[TODO — Verify with team]:** Adjust the "Skills Applied" column if any teammate wants specific tools/certifications or individual contributions highlighted.
-
 ---
 
 ## 3. Team Strategy

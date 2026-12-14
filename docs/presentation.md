@@ -1,7 +1,5 @@
 # Presentation Slide Deck — DEVASC NETCONF Automation
 
-> Export or copy these slides into PowerPoint (`docs/presentation.pptx`) or Google Slides, and attach your live screenshots from `docs/screenshots/`.
-
 ---
 
 ## Slide 1: Title & Team
@@ -48,11 +46,9 @@
 ---
 
 ## Slide 5: Before / After Configs & Diff
-- Show side-by-side / screenshot of:
-  - `outputs/<timestamp>_running_before.xml`
-  - `outputs/<timestamp>_running_after.xml`
-  - `outputs/<timestamp>_diff.txt`
-- *(Sample files available in `docs/screenshots/`)*
+- Running-config before changes: `docs/screenshots/running_before.xml`
+- Running-config after changes: `docs/screenshots/running_after.xml`
+- Unified diff: `docs/screenshots/diff.txt`
 
 ---
 
@@ -62,7 +58,7 @@
   - Overall status (`SUCCESS` / `FAILED`) and target host
   - Timestamp
   - Per-change verification status (`verified`, `NOT verified`, `not applied`)
-- *(Insert screenshot from WebEx room; sample text in `docs/screenshots/sample_webex_message.md`)*
+- Captured notification: `docs/screenshots/webex_message.md`
 
 ---
 
