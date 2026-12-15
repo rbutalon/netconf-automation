@@ -135,3 +135,51 @@ python -m unittest discover -s tests -v
 3. Commit only the files you own, then `git push -u origin <branch>`
 4. Open a pull request into `main` and ask one teammate to review it
 5. Never commit `.env` or real tokens or passwords
+
+
+## WebEx Notification Integration
+
+The application integrates with the Cisco WebEx Messaging API to notify L1 and L2 Support Engineers after network configuration updates.
+
+### Features
+
+- Sends Markdown notifications to a designated WebEx room.
+- Uses a WebEx Bot access token for authentication.
+- Retrieves credentials from environment variables.
+- Handles API and connection errors.
+- Returns True when a notification is successfully sent and False when an error occurs.
+
+### Configuration
+
+Create a local `.env` file using `.env.example` as a reference.
+
+Add the following WebEx credentials:
+
+```env
+WEBEX_TOKEN=your_bot_token
+WEBEX_ROOM_ID=your_room_id
+```
+
+Do not commit the `.env` file or expose your bot token.
+
+### Notification Module
+
+The notification module is located at:
+
+`notifications/webex_notify.py`
+
+Main function:
+
+`send_notification(message: str) -> bool`
+
+### Dependencies
+
+The WebEx integration uses:
+
+- `requests` for HTTP communication with the WebEx API.
+- `python-dotenv` for loading environment variables.
+
+### Testing
+
+The notification module must be tested using valid WebEx bot credentials and a WebEx room ID before being integrated into the complete NETCONF automation workflow.
+
