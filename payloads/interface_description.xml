@@ -1,0 +1,8 @@
+<config xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+  <interfaces xmlns="urn:ietf:params:xml:ns:yang:ietf-interfaces">
+    <interface>
+      <name>$interface_name</name>
+      <description>$description</description>
+    </interface>
+  </interfaces>
+</config>
